@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 24.51 24.17">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #734dff;
+      }
+
+      .cls-2 {
+        fill: none;
+      }
+
+      .cls-3 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-4 {
+        clip-path: url(#clippath-3);
+      }
+
+      .cls-5 {
+        clip-path: url(#clippath-2);
+      }
+
+      .cls-6 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-2" width="24.51" height="24.17"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="cls-2" width="24.51" height="24.17"/>
+    </clipPath>
+    <clipPath id="clippath-2">
+      <rect class="cls-2" width="24.51" height="24.17"/>
+    </clipPath>
+    <clipPath id="clippath-3">
+      <rect class="cls-2" width="24.51" height="24.17"/>
+    </clipPath>
+  </defs>
+  <g id="Capa_2-2" data-name="Capa 2">
+    <g>
+      <rect x="11.43" y="7.39" width="1.67" height="11.5"/>
+      <polygon points="18.87 10.57 17.2 10.57 17.2 8.52 7.2 8.52 7.2 10.24 5.54 10.24 5.54 6.88 18.87 6.88 18.87 10.57"/>
+      <path d="M2.6,21.62h19.31V2.57H2.6v19.05ZM22.47,22.17H2.04V2.02h20.43v20.15Z"/>
+      <rect class="cls-1" x=".28" y=".27" width="4.09" height="4.03"/>
+      <g class="cls-6">
+        <path class="cls-1" d="M.56,4.04h3.54V.55H.56v3.49ZM4.37,4.58H.28C.12,4.58,0,4.46,0,4.31V.27C0,.12.12,0,.28,0h4.09c.15,0,.28.12.28.27v4.03c0,.15-.12.27-.28.27"/>
+      </g>
+      <rect class="cls-1" x="20.14" y=".27" width="4.09" height="4.03"/>
+      <g class="cls-3">
+        <path class="cls-1" d="M20.42,4.04h3.54V.55h-3.54v3.49ZM24.23,4.58h-4.09c-.15,0-.28-.12-.28-.27V.27c0-.15.12-.27.28-.27h4.09c.15,0,.28.12.28.27v4.03c0,.15-.12.27-.28.27"/>
+      </g>
+      <rect class="cls-1" x=".28" y="19.87" width="4.09" height="4.03"/>
+      <g class="cls-5">
+        <path class="cls-1" d="M.56,23.63h3.54v-3.49H.56v3.49ZM4.37,24.17H.28C.12,24.17,0,24.05,0,23.9v-4.03c0-.15.12-.27.28-.27h4.09c.15,0,.28.12.28.27v4.03c0,.15-.12.27-.28.27"/>
+      </g>
+      <rect class="cls-1" x="20.14" y="19.87" width="4.09" height="4.03"/>
+      <g class="cls-4">
+        <path class="cls-1" d="M20.42,23.63h3.54v-3.49h-3.54v3.49ZM24.23,24.17h-4.09c-.15,0-.28-.12-.28-.27v-4.03c0-.15.12-.27.28-.27h4.09c.15,0,.28.12.28.27v4.03c0,.15-.12.27-.28.27"/>
+      </g>
+    </g>
+  </g>
+</svg>
